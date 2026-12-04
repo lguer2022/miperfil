@@ -194,6 +194,7 @@ function renderBooks() {
 
   chaptersListEl.innerHTML = visibleChapters.map(c => `
     <article class="chapter">
+      ${c.cover ? `<img class="chapter-cover" src="${esc(c.cover)}" alt="Tapa de ${esc(c.editor)}" loading="lazy">` : ''}
       <p class="chapter-in">En <em>${esc(c.editor)}</em>${c.year ? `, ${esc(c.year)}` : ''}</p>
       <h4 class="chapter-title">${esc(c.title)}</h4>
       ${c.desc ? `<p class="chapter-desc">${esc(c.desc)}</p>` : ''}
