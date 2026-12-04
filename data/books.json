@@ -49,17 +49,18 @@
   {
     "id": "chap-iberociencias",
     "type": "Capítulo de libro",
-    "title": "La Mirada Disputada",
+    "title": "La mirada disputada: mediación didáctica, autoridad epistémica y cambio epistemológico en la formación de licenciados y licenciadas en Producción de Bioimágenes en tiempos de inteligencia artificial generativa",
     "authors": "Guerschberg",
-    "editor": "Iberociencias — Capítulo de Libro",
-    "date": "2026",
+    "editor": "Conocimiento, sociedad y transformación. Perspectivas multidisciplinarias desde América Latina (Editorial Unibero)",
+    "date": "21 de noviembre de 2026",
     "year": 2026,
-    "pages": null,
-    "citation": "Guerschberg, L. (2026). La Mirada Disputada. En Iberociencias (en proceso editorial).",
+    "pages": "pp. 69–97",
+    "citation": "Guerschberg, L. (2026). La mirada disputada: mediación didáctica, autoridad epistémica y cambio epistemológico en la formación de licenciados y licenciadas en Producción de Bioimágenes en tiempos de inteligencia artificial generativa. En L. Guerschberg (Coord.), Conocimiento, sociedad y transformación. Perspectivas multidisciplinarias desde América Latina (pp. 69–97). Editorial Unibero. https://doi.org/10.67699/soc.lib.2026.006",
     "desc": "El capítulo analiza cómo la inteligencia artificial generativa transforma tanto la mediación docente como la autoridad epistémica en la educación superior, con foco en la formación en Producción de Bioimágenes de la UNPAZ. A partir de aportes de Kuhn, Chevallard, Foucault y la epistemología social contemporánea, sostiene que la IA no posee una autoridad epistémica autónoma, sino una autoridad testimonial delegada y revisable. En este contexto, el rol docente no desaparece, sino que se redefine como mediación crítica entre el conocimiento disciplinar, los contenidos generados por algoritmos y el saber enseñado. El capítulo propone, finalmente, una autoridad epistémica distribuida que integre la asistencia algorítmica sin desplazar el juicio profesional humano como instancia final de validación diagnóstica.",
-    "status": "Enviado",
-    "link": null,
-    "visible": true
+    "status": "Publicado",
+    "link": "https://unibero.org/index.php/libros/catalog/book/10/chapter/60",
+    "visible": true,
+    "isbn": "979-8-951967-05-3"
   },
   {
     "id": "book-eliva-1918",
