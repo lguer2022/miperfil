@@ -1,5 +1,22 @@
 [
   {
+    "id": "pub-2026-3",
+    "year": 2026,
+    "title": "De la Evaluación del Producto a la Evaluación del Proceso: Rediseño de la Evaluación Universitaria frente a la Inteligencia Artificial Generativa",
+    "authors": "Guerschberg",
+    "venue": "Ciencia Latina Revista Científica Multidisciplinar",
+    "type": "Artículo",
+    "date": "2026",
+    "status": "Publicado",
+    "citation": "Guerschberg, L. (2026). De la Evaluación del Producto a la Evaluación del Proceso: Rediseño de la Evaluación Universitaria frente a la Inteligencia Artificial Generativa. Ciencia Latina Revista Científica Multidisciplinar, 10(5), 4977-5000. https://doi.org/10.37811/cl_rcm.v10i5.26342",
+    "link": "https://ciencialatina.org/index.php/cienciala/article/view/26342",
+    "tags": [
+      "Tecnología en educación superior",
+      "Pedagogía y representaciones sociales"
+    ],
+    "visible": true
+  },
+  {
     "id": "pub-2026-1",
     "year": 2026,
     "title": "Cuando los copilotos confabulan: una revisión crítica de las alucinaciones en la escritura científica asistida por inteligencia artificial",
@@ -30,23 +47,6 @@
     "tags": [
       "Soberanía digital y software libre",
       "Tecnología en educación superior"
-    ],
-    "visible": true
-  },
-  {
-    "id": "pub-2026-3",
-    "year": 2026,
-    "title": "De la evaluación del producto a la evaluación del proceso: rediseño de la evaluación universitaria frente a la inteligencia artificial generativa",
-    "authors": "Guerschberg",
-    "venue": "Ciencia Latina Revista Científica Multidisciplinar",
-    "type": "Artículo",
-    "date": "2026",
-    "status": "Aceptado",
-    "citation": "Guerschberg, L. (en prensa). De la evaluación del producto a la evaluación del proceso: rediseño de la evaluación universitaria frente a la inteligencia artificial generativa. Ciencia Latina Revista Científica Multidisciplinar.",
-    "link": null,
-    "tags": [
-      "Tecnología en educación superior",
-      "Pedagogía y representaciones sociales"
     ],
     "visible": true
   },
