@@ -60,7 +60,8 @@
     "status": "Publicado",
     "link": "https://unibero.org/index.php/libros/catalog/book/10/chapter/60",
     "visible": true,
-    "isbn": "979-8-951967-05-3"
+    "isbn": "979-8-951967-05-3",
+    "cover": "assets/libro_unibero.png"
   },
   {
     "id": "book-eliva-1918",
